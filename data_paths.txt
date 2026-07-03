@@ -1,0 +1,8 @@
+data: ./data/cityD-dataset_filtered.parquet
+params:
+  cluster_eps: 2.0
+  cluster_min_samples: 3
+  cluster_merge_dist: 4.0
+  cluster_max_radius: 5.0
+  snapping_radius: 5.0
+  grid_size: 5.0
